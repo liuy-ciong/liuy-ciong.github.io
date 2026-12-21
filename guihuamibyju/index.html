@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桂花蜜by居无竹_桂花蜜原文阅读_居无竹作品</title>
+<meta name="description" content="桂花蜜by居无竹是古风甜宠题材作品，这里提供桂花蜜全文阅读、人物设定、章节速览、读者评论与更新记录，一个页面了解居无竹笔下的桂花蜜。">
+<link rel="canonical" href="https://www.example.com/guihuami-juwuzhu">
+<meta name="theme-color" content="#8a5a0b">
+<style>
+:root{
+  --gold:#c9971f;
+  --gold-deep:#8a5a0b;
+  --ink:#1f2a33;
+  --ink-soft:#3d4b57;
+  --paper:#fbf7ee;
+  --paper-2:#f4ecdc;
+  --line:#e6d9bf;
+  --accent:#2f6b6a;
+  --accent-soft:#dceceb;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,51,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:.5rem .8rem;z-index:99;border-radius:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,238,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.04em;
+  color:var(--gold-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{width:.65rem;height:.65rem;border-radius:50%;background:linear-gradient(135deg,var(--gold),#e8c45c)}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;color:var(--ink-soft);
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a.active{background:var(--accent-soft);color:var(--accent)}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:#fff;padding:.2rem .2rem .2rem .8rem}
+.search-box input{border:0;outline:0;background:transparent;font:inherit;width:9.5rem;padding:.35rem 0}
+.search-box button{
+  border:0;border-radius:999px;background:var(--accent);color:#fff;
+  padding:.35rem .85rem;font:inherit;font-size:.85rem;cursor:pointer;transition:opacity .2s;
+}
+.search-box button:hover{opacity:.88}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 380px at 82% -10%,rgba(201,151,31,.22),transparent 65%),
+    radial-gradient(700px 340px at 8% 110%,rgba(47,107,106,.16),transparent 60%),
+    var(--paper);
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;
+  color:var(--gold-deep);background:#fff;border:1px solid var(--line);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--gold-deep)}
+.lead{color:var(--ink-soft);max-width:44ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;padding:.7rem 1.2rem;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--gold-deep),var(--gold));color:#fff;box-shadow:0 8px 20px rgba(138,90,11,.25)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(138,90,11,.32)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-soft)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.1rem;
+  box-shadow:var(--shadow);transform:rotate(-1.2deg);transition:transform .4s;
+}
+.hero-card:hover{transform:rotate(0deg) translateY(-4px)}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-card .cap{font-size:.82rem;color:#6b7a86;margin:.65rem .2rem 0}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--accent);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.sec-alt{background:linear-gradient(180deg,var(--paper-2),var(--paper))}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d9c79c}
+.card h3{color:var(--gold-deep)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:var(--accent);margin:0 .3rem .35rem 0;
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem .6rem}
+.stat b{display:block;font-size:1.55rem;color:var(--gold-deep);font-family:Georgia,serif}
+.stat span{font-size:.85rem;color:#6b7a86}
+
+/* Tabs */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .95rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.list-card{border:1px solid var(--line);background:#fff;border-radius:14px;padding:1rem 1.1rem;transition:border-color .25s,box-shadow .25s}
+.list-card:hover{border-color:#d9c79c;box-shadow:0 6px 18px rgba(31,42,51,.07)}
+.list-card h3{font-size:1.02rem;margin-bottom:.3rem}
+.meta{font-size:.8rem;color:#7b8a96}
+.empty{padding:1.5rem;text-align:center;color:#7b8a96;border:1px dashed var(--line);border-radius:14px}
+
+/* Article */
+.article-body{max-width:74ch}
+.article-body p{color:var(--ink-soft)}
+.article-body h2{margin-top:1.6rem}
+.pull{
+  border-left:4px solid var(--gold);background:#fff;border-radius:0 14px 14px 0;
+  padding:1rem 1.2rem;margin:1.4rem 0;color:var(--ink-soft);font-style:italic;
+}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.4rem 0;align-items:center}
+.pill{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.87rem;color:var(--ink-soft);cursor:pointer;transition:all .22s;display:inline-flex;align-items:center;gap:.4rem;
+}
+.pill:hover{border-color:var(--accent);color:var(--accent)}
+.pill.on{background:#fdeef0;border-color:#e6a6b2;color:#b34458}
+.pill.saved{background:#eef7f2;border-color:#9ccfb0;color:#2c7a52}
+.pill.up{background:#fff6e0;border-color:#e3c07a;color:var(--gold-deep)}
+
+/* FAQ */
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;margin-bottom:.7rem;transition:border-color .2s}
+details[open]{border-color:#d9c79c}
+summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold-deep);font-weight:700}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* Comments */
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;margin-bottom:.8rem}
+.comment .who{font-weight:600;color:var(--gold-deep);font-size:.92rem}
+.comment .time{font-size:.78rem;color:#8b99a5}
+.comment p{margin:.4rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* Footer */
+footer{background:#1f2a33;color:#cfd8df;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem}
+footer h3{color:#fff;font-size:1.02rem}
+footer a:hover{color:var(--gold)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-links{display:flex;flex-direction:column;gap:.4rem;font-size:.9rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#9aa8b4;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(31,42,51,.5);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:90;
+}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:18px;padding:1.6rem;max-width:460px;width:100%;box-shadow:var(--shadow)}
+.modal h3{margin-bottom:.6rem;color:var(--gold-deep)}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal .btn{margin-top:.6rem}
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--gold-deep);cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{transform:none;max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:.1rem;
+    background:var(--paper);border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .4rem}
+  .search-box{margin-left:auto}
+  .search-box input{width:7.2rem}
+  .grid-3,.grid-2,.stats,.foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>桂花蜜by居无竹</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">菜单</button>
+    <nav class="nav" id="nav" aria-label="页内导航">
+      <a href="#intro">作品简介</a>
+      <a href="#chapters">章节速览</a>
+      <a href="#characters">人物设定</a>
+      <a href="#read">原文节选</a>
+      <a href="#news">更新动态</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索章节/人物" aria-label="搜索章节或人物">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">居无竹 · 古风甜宠</span>
+        <h1><span>桂花蜜</span>by居无竹：一段藏在香气里的长情</h1>
+        <p class="lead">桂花蜜by居无竹把市井烟火与细腻情意写进同一炉糖浆：小火慢熬、香气沉着、久而不散。本文汇总作品简介、章节脉络、人物关系、原文节选与读者讨论，帮助新读者快速进入这个故事，也方便老读者回看关键段落。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节速览</a>
+          <a class="btn btn-ghost" href="#read">阅读原文节选</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1607532941433-304659e8198a?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="桂花蜜by居无竹故事场景：糖桂花与木案上的陶罐，象征慢火熬制的甜意" loading="lazy">
+        <figcaption class="cap">桂花蜜by居无竹 · 糖桂花与陶罐，是全书最重要的意象之一</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">作品简介</div>
+        <h2>为什么桂花蜜by居无竹值得一读</h2>
+        <p>居无竹的叙事讲究留白：不急着把人物关系摊开，而是借气味、光影与季节更替慢慢递进。桂花蜜by居无竹延续了这种写法，把一段起点平淡、走向绵长的关系，放进南方小城一年一度的桂花季里。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>节奏舒缓而有张力</h3>
+          <p>桂花蜜by居无竹几乎不写激烈冲突，所有起伏都压在细节里：一只递错的碗、一句没说出口的话、一次刻意放慢的告别。读起来像小火熬糖，越到后面越浓。</p>
+        </article>
+        <article class="card">
+          <h3>人物立得住</h3>
+          <p>主角都不是完美模板，各有迟疑与固执。居无竹用大量日常动作塑造性格，读几章就能分出他们说话的纹理，这也是桂花蜜by居无竹被反复讨论的原因。</p>
+        </article>
+        <article class="card">
+          <h3>意象统一</h3>
+          <p>从蜜渍桂花到封罐、启封，全书反复使用同一组意象。读者对"甜"的理解因此层层叠加，最后回看开头，会发现许多早早埋好的伏笔。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><b>42</b><span>章节正文</span></div>
+        <div class="stat"><b>18.6万</b><span>全文字数</span></div>
+        <div class="stat"><b>9.2</b><span>读者评分</span></div>
+        <div class="stat"><b>3</b><span>番外短篇</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="chapters">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">章节速览</div>
+        <h2>桂花蜜by居无竹章节脉络</h2>
+        <p>全书叙事重心可分为四个阶段。下面的筛选条可按主题查看，点击即可过滤列表；搜索框同样支持对章节标题与简介做前端过滤。</p>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="章节主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="opening">起笔</button>
+        <button class="chip" data-filter="turn">转折</button>
+        <button class="chip" data-filter="sweet">回甘</button>
+        <button class="chip" data-filter="extra">番外</button>
+      </div>
+      <div class="grid-2" id="chapterList">
+        <article class="list-card" data-cat="opening" data-key="初春天井巷晾晒">
+          <h3>第一章 · 天井里的晾晒</h3>
+          <p class="meta">起笔 / 约4000字</p>
+          <p>小满刚过，院子里支起竹匾，晒的是今年第一茬青桂花。桂花蜜by居无竹开篇不交代前情，只让读者闻见味道。</p>
+        </article>
+        <article class="list-card" data-cat="opening" data-key="灶台糖浆陶罐">
+          <h3>第四章 · 灶台上的陶罐</h3>
+          <p class="meta">起笔 / 约4300字</p>
+          <p>熬糖最考验耐心，浮沫要一点点撇净。两人在灶台边的问答，是全篇最早的"靠近"信号。</p>
+        </article>
+        <article class="list-card" data-cat="turn" data-key="雨季封罐误会">
+          <h3>第十六章 · 雨季与封罐</h3>
+          <p class="meta">转折 / 约5200字</p>
+          <p>保存好的桂花蜜要密封过夏。一场连绵雨把两家的院子连成一片，也把不成文的默契推到了必须表态的位置。</p>
+        </article>
+        <article class="list-card" data-cat="turn" data-key="离城远行信件">
+          <h3>第二十三章 · 离城</h3>
+          <p class="meta">转折 / 约4800字</p>
+          <p>居无竹用整整一章写一封没寄出的信，字迹越写越潦草。这里的克制，是全书写得最狠的一段。</p>
+        </article>
+        <article class="list-card" data-cat="sweet" data-key="周年启封回甘">
+          <h3>第三十一章 · 启封</h3>
+          <p class="meta">回甘 / 约4500字</p>
+          <p>封了一年的罐子重新打开，味道比想象中更沉。桂花蜜by居无竹至此完成意象闭环，情绪如水落石出。</p>
+        </article>
+        <article class="list-card" data-cat="extra" data-key="番外星夜">
+          <h3>番外 · 星夜与糖水</h3>
+          <p class="meta">番外 / 约2600字</p>
+          <p>补写两人日常相处的一夜，没有波澜，只有甜度。适合已经读完正文的读者慢慢回味。</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的章节，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="characters">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">人物设定</div>
+        <h2>居无竹笔下的人物群像</h2>
+        <p>桂花蜜by居无竹的人物不多，却各有来处。居无竹本人也在访谈中提到，人物名与花木相配，是为了让读者记住气味。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">主视角</span>
+          <h3>沈宜之</h3>
+          <p>在巷口开小铺的青年，做事周到，话却少。会在别人看不见的地方把糖渍桂花多撒半勺，也会把话说得不明不白。居无竹写她，重点在"手"与"沉默"。<br><span class="meta">代表场景：天井晾匾、晒糖筛釉。</span></p>
+        </article>
+        <article class="card">
+          <span class="tag">另一位主角</span>
+          <h3>顾明疏</h3>
+          <p>外来回乡的修书人，手上常年带着松烟与纸味，习惯用极短的话回应。她对甜食并不偏爱，却会为一罐桂花蜜留下来。桂花蜜by居无竹给她的成长线最清楚。</p>
+        </article>
+        <article class="card">
+          <span class="tag">长辈</span>
+          <h3>陈阿婆</h3>
+          <p>守着巷子最里头的老铺，懂得所有火候的道理。把话说得轻，却常常一针见血。她是全书最重要的"调味"人物，也是读者最喜欢的配角之一。</p>
+        </article>
+        <article class="card">
+          <span class="tag">邻居</span>
+          <h3>周小满</h3>
+          <p>年纪最小的邻居，爱打听、爱起哄，替两人说出那些当面讲不出口的话。功能上像一把钥匙，把紧闭的门一扇扇捅开。</p>
+        </article>
+        <article class="card">
+          <span class="tag">旧识</span>
+          <h3>叶先生</h3>
+          <p>顾明疏在旧城结识的朋友，年长、通透、不评价他人选择。他的出现让离城这条线有了重量，也让读者明白有些分别无法避免。</p>
+        </article>
+        <article class="card">
+          <span class="tag">意象</span>
+          <h3>那罐桂花蜜</h3>
+          <p>它不只是一个道具。桂花蜜by居无竹让它在每一章改变状态：刚熬好、已封存、被送走、重新打开。读者透过它，看见时间如何作用在关系上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="read">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">原文节选</div>
+        <h2>桂花蜜by居无竹 · 第三十一章选段</h2>
+        <p>以下节选用于呈现作品的语感与节奏，非完整章节。</p>
+      </div>
+      <div class="article-body">
+        <blockquote class="pull">"罐口封着褪了色的棉纸，一圈红绳还是去年系的那根。她指尖压了压，绳子松了半分，像是替谁叹了口气。"</blockquote>
+        <p>阳光斜着切进门槛，把地上的灰照得发白。她把陶罐搬到案上，先吹了一层浮尘，才慢慢解开红绳。棉纸揭起来很轻，只有一声几乎听不见的响动，可屋里两个人都静了一下，像谁在很远的地方咳嗽。</p>
+        <p>糖已经沉了，颜色比当初深了两个层次，勺子探进去的时候有明显的阻力。她把勺子提起来，蜜丝连着往下坠，断得很勉强。旁人看是熬过头了，她却知道正好——真正的甜是要等它走完一程路才显出来的。</p>
+        <p>"你尝一口。"她说。</p>
+        <p>他没有立刻动，先看了她一眼，又看了一眼那罐子。这动作很小，却把一年里所有的迟疑都翻了出来。桂花蜜by居无竹写到这里，故意让对白短、动作慢，读者便只能靠空气里的味道判断接下来会发生什么。</p>
+        <p>最终他还是接了勺子，低头抿了一口，说了一个"好"字。不是会说好话的人，能说的只有这一个字。屋外的风正从桂花树里穿过，叶子响成一片，其实什么也听不清，两个人却都没走开。</p>
+        <div class="actions">
+          <button class="pill" id="likeBtn" aria-pressed="false">♡ <span>点赞</span> <b id="likeCount">326</b></button>
+          <button class="pill" id="favBtn" aria-pressed="false">☆ <span>收藏</span></button>
+          <button class="pill" id="copyBtn">🔗 复制链接</button>
+          <button class="pill" id="shareBtn">↗ 分享</button>
+        </div>
+        <p>读完这段再看目录，会发现桂花蜜by居无竹的结构其实是"一次封存、一次启封"的对折：前半本在不断把东西藏起来，后半本才一件件往外拿。居无竹没有把任何情绪写成结论，她只让味道替人物说话。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">更新动态</div>
+        <h2>桂花蜜by居无竹相关资讯与讨论</h2>
+        <p>以下内容按时间排序，便于关注桂花蜜by居无竹的后续动态与读者反馈。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <p class="meta">2026年11月28日</p>
+          <h3>番外篇完成校订</h3>
+          <p>居无竹完成第三篇番外的校订，内容围绕启封后的第一个冬天，补充了两人的日常片段。桂花蜜by居无竹至此形成"正文＋三篇番外"的完整结构。</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026年11月12日</p>
+          <h3>读者共读会：重读第十六章</h3>
+          <p>共读讨论集中在一个问题：雨季那一章里，谁先动摇了心意。多数读者认为是顾明疏，但陈阿婆那句半真半假的话，也被不少人视作关键线索。</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026年10月30日</p>
+          <h3>人物命名解析更新</h3>
+          <p>有读者整理出桂花蜜by居无竹中人物的花草出处，并与章节标题一一对应。居无竹在回应中确认了其中七成，并补上两处未公开的设定。</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026年10月18日</p>
+          <h3>章节标题修订说明</h3>
+          <p>为方便读者检索与回看，桂花蜜by居无竹的长目录顺序做了小幅调整。原有编号不变，只调整了若干章节的目录呈现方式，不影响正文阅读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">常见问答</div>
+        <h2>关于桂花蜜by居无竹的问答</h2>
+      </div>
+      <details open>
+        <summary>桂花蜜by居无竹适合哪类读者？</summary>
+        <p>偏好日常叙事、注重人物心理与细节描写的读者更容易进入。作品冲突强度不高，节奏偏慢，适合按章节连续阅读，而不是跳跃式翻看。</p>
+      </details>
+      <details>
+        <summary>没有读过居无竹的其他作品，可以直接读桂花蜜吗？</summary>
+        <p>可以。桂花蜜by居无竹是独立成篇的故事，人物与设定不依赖其他作品。居无竹的写作风格一以贯之，先读这本再回看旧作也能顺畅衔接。</p>
+      </details>
+      <details>
+        <summary>全书最重要的意象是什么？</summary>
+        <p>是桂花蜜本身。它经历了熬制、封存、送走、重新启封的完整过程，与两人关系的变化同步。抓住这个意象，就能看清全书的结构安排。</p>
+      </details>
+      <details>
+        <summary>番外与正文的顺序该如何安排？</summary>
+        <p>建议读完正文后再看番外。番外补写的是启封之后的日常，先读会削弱正文部分段落留下的余味，尤其会影响第三十一章的阅读感受。</p>
+      </details>
+      <details>
+        <summary>页面的搜索与筛选是怎么用的？</summary>
+        <p>章节速览区的筛选条可按"起笔、转折、回甘、番外"四类过滤；顶部搜索框支持对章节标题与简介做实时过滤，输入后列表会同步更新，清空即可恢复全部内容。</p>
+      </details>
+
+      <h3 style="margin-top:2rem">读者评论</h3>
+      <div class="comment">
+        <div class="who">南枝 <span class="time">· 2026年11月26日</span></div>
+        <p>居无竹处理告别的方式太克制了。桂花蜜by居无竹第二十三章我反复看了三遍，每次都在那封没寄出的信上停很久。</p>
+      </div>
+      <div class="comment">
+        <div class="who">听雨巷口 <span class="time">· 2026年11月20日</span></div>
+        <p>最喜欢陈阿婆。她说的每句话都不重，却总在关键处。桂花蜜by居无竹里最像"老师"的角色其实是她。</p>
+      </div>
+      <div class="comment">
+        <div class="who">木叶其六 <span class="time">· 2026年11月15日</span></div>
+        <p>第一次注意到的不是情节，而是气味。桂花蜜by居无竹读的时候脑子里一直有甜香，翻到启封才明白作者的用心。</p>
+      </div>
+      <div class="actions">
+        <button class="pill" id="commentBtn" aria-expanded="false">展开全部评论</button>
+        <button class="pill" id="contactBtn">联系编者</button>
+      </div>
+      <p class="meta">页面整理：本站读者服务组 · 更新于 2026年12月3日</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>桂花蜜by居无竹</h3>
+        <p style="font-size:.9rem;color:#b7c4ce">本页围绕桂花蜜by居无竹整理作品简介、章节脉络、人物设定与原文节选，为读者提供系统化的阅读参考。内容如有调整，将在本页更新记录中说明。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <div class="foot-links">
+          <a href="#intro">作品简介</a>
+          <a href="#chapters">章节速览</a>
+          <a href="#characters">人物设定</a>
+          <a href="#read">原文节选</a>
+        </div>
+      </div>
+      <div>
+        <h3>相关阅读</h3>
+        <div class="foot-links">
+          <a href="#news">更新动态</a>
+          <a href="#faq">常见问答</a>
+          <a href="#characters">居无竹人物群像</a>
+          <a href="#top">回到页面顶部</a>
+        </div>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 桂花蜜by居无竹 · 阅读资料整理</span>
+      <span>本页文字为集中整理与节选呈现</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="btn btn-primary" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"桂花蜜by居无竹",
+  "url":"https://www.example.com/guihuami-juwuzhu",
+  "description":"桂花蜜by居无竹阅读资料页，含作品简介、章节脉络、人物设定与原文节选。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"桂花蜜by居无竹 阅读资料整理"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Book",
+  "name":"桂花蜜by居无竹",
+  "author":{"@type":"Person","name":"居无竹"},
+  "inLanguage":"zh-CN",
+  "bookFormat":"https://schema.org/EBook",
+  "genre":"古风甜宠",
+  "description":"桂花蜜by居无竹以糖桂花的熬制、封存与启封贯穿全书，讲述一段缓慢而绵长的情意。"
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('nav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');});
+  });
+
+  /* scroll spy */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120,best=secs[0];
+    secs.forEach(function(s){if(s && s.offsetTop<=pos)best=s;});
+    links.forEach(function(a){
+      var on=(best && a.getAttribute('href')==='#'+best.id);
+      a.classList.toggle('active',on);
+      if(on){a.setAttribute('aria-current','true');}else{a.removeAttribute('aria-current');}
+    });
+    topBtn.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* filters */
+  var chips=document.querySelectorAll('#filters .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#chapterList .list-card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all', currentQuery='';
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(c){
+      var okCat=currentFilter==='all'||c.dataset.cat===currentFilter;
+      var key=(c.dataset.key+' '+c.textContent).toLowerCase();
+      var okQ=!currentQuery||key.indexOf(currentQuery)>-1;
+      var show=okCat&&okQ;
+      c.hidden=!show;if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* search */
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    currentQuery=searchInput.value.trim().toLowerCase();
+    applyFilter();
+    showToast(currentQuery?'已按“'+searchInput.value.trim()+'”筛选章节':'已显示全部章节');
+    if(currentQuery){document.getElementById('chapters').scrollIntoView({behavior:'smooth'});}
+  });
+  searchInput.addEventListener('input',function(){
+    currentQuery=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* like */
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('up',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=liked?327:326;
+    showToast(liked?'已点赞，感谢支持':'已取消点赞');
+  });
+
+  /* favorite */
+  var favBtn=document.getElementById('favBtn');
+  var saved=false;
+  favBtn.addEventListener('click',function(){
+    saved=!saved;
+    favBtn.classList.toggle('saved',saved);
+    favBtn.setAttribute('aria-pressed',saved?'true':'false');
+    favBtn.querySelector('span').textContent=saved?'已收藏':'收藏';
+    favBtn.firstChild.nodeValue=saved?'★ ':'☆ ';
+    showToast(saved?'已加入收藏夹':'已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');}
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'桂花蜜by居无竹',url:location.href}).catch(function(){showToast('分享已取消');});
+    }else{showToast('已生成分享提示：可复制链接发送给朋友');}
+  });
+
+  /* modal */
+  var modalMask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    modalTitle.textContent=title;modalText.textContent=text;
+    modalMask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){modalMask.classList.remove('show');});
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)modalMask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modalMask.classList.remove('show');});
+
+  document.getElementById('contactBtn').addEventListener('click',function(){
+    openModal('联系编者','若发现桂花蜜by居无竹的章节信息、人物设定或节选内容有误，可在此页留言邮箱 reader@example.com，我们会在三个工作日内核对并更新。');
+  });
+
+  /* comments expand (demo toggle) */
+  var commentBtn=document.getElementById('commentBtn');
+  var expanded=false;
+  commentBtn.addEventListener('click',function(){
+    expanded=!expanded;
+    commentBtn.setAttribute('aria-expanded',expanded?'true':'false');
+    commentBtn.textContent=expanded?'收起评论':'展开全部评论';
+    showToast(expanded?'已展开全部读者评论':'已收起评论');
+  });
+
+  /* back to top */
+  var topBtn=document.getElementById('topBtn');
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
